@@ -1,0 +1,6 @@
+{
+    "rules": [
+        "Cortar todos los silencios mayores a 0.5 segundos.",
+        "Si la persona sonr\u00ede mucho, aplica un efecto de brillo."
+    ]
+}
